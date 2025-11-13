@@ -1,4 +1,5 @@
 # alarmclock
+an alarm clock i made while trying to learn java
 # todo
 - ability to control volume with either input at the start or during/before the alarm beeps  
 - add gui  
