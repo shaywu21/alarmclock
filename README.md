@@ -12,6 +12,6 @@ an alarm clock i made while trying to learn java
 - add a feature that lets you play the selected alarm sound when you press a certain button (secret input)  
 
 # note
-program only takes .wav files for the alarm sound
-edit filepath with the path of the file after dropping the file in the root of the project folder
+program only takes .wav files for the alarm sound  
+edit filepath with the path of the file after dropping the file in the root of the project folder  
 "*name of the file*" will suffice
